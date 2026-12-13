@@ -1,0 +1,40 @@
+node_modules/
+dist/
+.wrangler/
+.tools/
+.env
+.env.*
+.dev.vars
+!.env.example
+
+# Engagement data stays local: scope docs, recon output and evidence can contain
+# client-confidential material.
+engagements/
+
+# Local recon artifacts
+*.har
+*.cap
+*.pcapng
+recon/
+findings/
+notes/
+
+# Local-only working files: agent config, chat attachments, screenshots of other
+# work, and the launcher with this machine's paths. Not part of the app.
+.cloud-attachments/
+.freebuff/
+.claude/
+.mcp.json
+CLAUDE.md
+RULES.md
+shots/
+lab-questions.html
+build-lab-pdf.py
+cal-small.png
+setup-hibernation.sh
+*.pdf
+killchain.desktop
+
+# OS and editor
+.DS_Store
+*.swp
